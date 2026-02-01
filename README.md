@@ -142,7 +142,7 @@ După pornire, Nox va inițializa toate modulele și va aștepta comenzi vocale 
 
 MIT License
 
-Copyright (c) [2026] [Vladut Timofti]
+Copyright (c) [2026] [Vlad Timofti]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -307,7 +307,7 @@ Nox is under active development. Structure and features may change frequently.
 
 MIT License
 
-Copyright (c) [2026] [Vladut Timofti]
+Copyright (c) [2026] [Vlad Timofti]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
